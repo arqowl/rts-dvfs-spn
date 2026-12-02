@@ -1,0 +1,21 @@
+{
+  "_nota": "serviceMean = 1/mu, o mesmo valor da Definition no Mercury. Potencias sao ilustrativas: troque por datasheet/medicao. Tarifa: media residencial Brasil 2025, sem tributos (MME/SNEE, Informativo Tarifario 2025, Tabela 7, fonte ANEEL).",
+  "K": 10,
+  "tarifa_R$_kWh": 0.746,
+  "cenarios": {
+    "RTS": {
+      "rotulo": "Race-to-Sleep",
+      "arquivo": "rts.csv",
+      "serviceMean": 0.01,
+      "P_ativo": 40.0,
+      "P_sleep": 2.0
+    },
+    "DVFS": {
+      "rotulo": "DVFS",
+      "arquivo": "dvfs.csv",
+      "serviceMean": 0.016667,
+      "P_ativo": 15.0,
+      "P_sleep": 2.0
+    }
+  }
+}
